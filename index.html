@@ -1,0 +1,109 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Privacy Policy - Tu Inventario</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <header>
+    <!--img src="logo.png" alt="InventarioApp Logo" /-->
+    <h1>Privacy Policy</h1>
+    <p>Tu Inventario</p>
+    <div class="lang-switch">
+      <button onclick="showSection('en')">English</button>
+      <button onclick="showSection('es')">Español</button>
+    </div>
+  </header>
+
+  <main>
+    <!-- English Policy -->
+    <section id="policy-en">
+      <h2>1. Information We Collect</h2>
+      <p>The "Tu Inventario" application requires each employee to use a <strong>unique employee code</strong> to access the application.
+      This code is used only as an identifier to control access and usage of the app. 
+      The application also collects data from scanned products on store shelves, including their categorization by <em>Tags</em> and <em>Shelfs</em>.</p>
+
+      <h2>2. Data Storage</h2>
+      <p>Inventory data is stored only in a <strong>local database</strong> on the employee’s device. 
+      No data is transmitted to external servers or third parties.</p>
+
+      <h2>3. Use of Information</h2>
+      <p>The collected data is used exclusively for <strong>inventory management purposes</strong> within stores. 
+      It is not shared with third parties.</p>
+
+      <h2>4. Device Permissions</h2>
+      <p>The app requires access to the <strong>camera</strong> only for scanning products. 
+      It does not access photos, files, or any other data.</p>
+
+      <h2>5. Restricted Access</h2>
+      <p>InventarioApp is limited to authorized employees of the service provider. 
+      Access is secured through the employee code.</p>
+
+      <h2>6. Security</h2>
+      <p>Reasonable security measures are applied to protect local data. 
+      Employees should also keep their devices updated and secured.</p>
+
+      <h2>7. User Rights</h2>
+      <p>Employees can request clarifications about their data. 
+      Uninstalling the app permanently deletes all stored data.</p>
+
+      <h2>8. Changes to This Policy</h2>
+      <p>We may update this Privacy Policy when necessary. Changes will be posted here.</p>
+
+      <h2>9. Contact</h2>
+      <p>For questions: <a href="mailto:dcaf82@gmail.com">dcaf82@gmail.com</a></p>
+    </section>
+
+    <!-- Spanish Policy -->
+    <section id="policy-es" style="display:none;">
+      <h2>1. Información que Recopilamos</h2>
+      <p>La aplicación "Tu Inventario" requiere que cada empleado use un <strong>código único</strong> para acceder a la aplicación. 
+      Este código se utiliza únicamente como identificador para controlar el acceso y uso de la app. 
+      Además, la aplicación recopila datos de productos escaneados en los estantes, incluyendo su categorización por <em>Tags</em> y <em>Shelfs</em>.</p>
+
+      <h2>2. Almacenamiento de Datos</h2>
+      <p>La información se almacena únicamente en una <strong>base de datos local</strong> en el dispositivo del empleado. 
+      No se transmite a servidores externos ni a terceros.</p>
+
+      <h2>3. Uso de la Información</h2>
+      <p>Los datos recopilados se utilizan exclusivamente para <strong>gestión de inventarios</strong>. 
+      No se comparten con terceros.</p>
+
+      <h2>4. Permisos del Dispositivo</h2>
+      <p>La aplicación requiere acceso a la <strong>cámara</strong> únicamente para el escaneo de productos. 
+      No accede a fotos, archivos u otra información.</p>
+
+      <h2>5. Acceso Restringido</h2>
+      <p>InventarioApp solo puede ser usada por empleados autorizados del proveedor del servicio. 
+      El acceso está protegido con el código de empleado.</p>
+
+      <h2>6. Seguridad</h2>
+      <p>La app implementa medidas razonables para proteger los datos locales. 
+      El empleado debe mantener su dispositivo actualizado y seguro.</p>
+
+      <h2>7. Derechos del Usuario</h2>
+      <p>El empleado puede solicitar aclaraciones sobre el uso de su código. 
+      Al desinstalar la aplicación, los datos se eliminan permanentemente.</p>
+
+      <h2>8. Cambios en esta Política</h2>
+      <p>Podemos actualizar esta Política cuando sea necesario. Los cambios se publicarán aquí.</p>
+
+      <h2>9. Contacto</h2>
+      <p>For questions: <a href="mailto:dcaf82@gmail.com">dcaf82@gmail.com</a></p>
+    </section>
+  </main>
+
+  <footer>
+    <p>Last updated: September 2025</p>
+  </footer>
+
+  <script>
+    function showSection(lang) {
+      document.getElementById('policy-en').style.display = lang === 'en' ? 'block' : 'none';
+      document.getElementById('policy-es').style.display = lang === 'es' ? 'block' : 'none';
+    }
+  </script>
+</body>
+</html>
